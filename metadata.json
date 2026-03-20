@@ -1,0 +1,5 @@
+{
+  "name": "SmartChef",
+  "description": "AI-powered recipe generator that helps you cook with ingredients you already have at home, optimized for Indian households.",
+  "requestFramePermissions": []
+}
